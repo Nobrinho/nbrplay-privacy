@@ -15,9 +15,10 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<div class="read-progress" aria-hidden="true"></div>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="./"><img src="logo.png" alt="" width="40" height="40">NBR Play</a>
+    <a class="brand" href="./"><img src="logo.png" alt="NBR Play" width="40" height="40" decoding="async">NBR Play</a>
     <nav class="site-nav" aria-label="Páginas">
       <a href="./" aria-current="page">Privacidade</a>
       <a href="instalar/">Instalar o app</a>
@@ -188,8 +189,29 @@
 
 <footer class="site-footer">
   <div class="container">
-    <span>NBR Play</span>
-    <span class="links"><a href="instalar/">Instalar o app</a><a href="mailto:nbrplay@outlook.com">nbrplay@outlook.com</a></span>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="./"><img src="logo.png" alt="NBR Play" width="32" height="32" decoding="async">NBR Play</a>
+        <p>Cliente de mídia para TV, Fire TV, projetor e celular Android. Não hospeda nem distribui conteúdo.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <span class="label">Páginas</span>
+          <a href="./">Privacidade</a>
+          <a href="instalar/">Instalar o app</a>
+          <a href="apk/">Baixar APK</a>
+        </div>
+        <div class="footer-col">
+          <span class="label">Contato &amp; LGPD</span>
+          <a href="mailto:nbrplay@outlook.com">nbrplay@outlook.com</a>
+          <span class="footer-meta">Lei 13.709/2018 (LGPD)</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>NBR Play · Android 6.0 ou mais novo</span>
+      <a class="footer-pill" href="instalar/">Downloader: <code>5801714</code></a>
+    </div>
   </div>
 </footer>
 </body>

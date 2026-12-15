@@ -27,24 +27,26 @@
 <body>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="../"><img src="../logo.png" alt="NBR Play" width="40" height="40" decoding="async">NBR Play</a>
+    <a class="brand" href="../index.html"><img src="../assets/brand.png" alt="" width="40" height="40" decoding="async">NBR Play</a>
     <nav class="site-nav" aria-label="Páginas">
-      <a href="../">Privacidade</a>
-      <a href="../instalar/">Instalar o app</a>
-      <a href="./" aria-current="page">Baixar APK</a>
+      <a href="../index.html">Início</a>
+      <a href="../index.html#privacidade">Privacidade</a>
+      <a href="../instalar/index.html">Instalar</a>
+      <a href="index.html" aria-current="page">Baixar APK</a>
     </nav>
   </div>
 </header>
 
 <main class="dl-wrap">
   <div class="card code-card dl-card">
-    <img src="../logo.png" alt="NBR Play" width="72" height="72" decoding="async">
+    <img src="../assets/brand.png" alt="" width="72" height="72" decoding="async">
     <h1>Baixando o NBR Play…</h1>
     <div class="dl-bar" aria-hidden="true"></div>
+    <p>O NBR Play exige uma conta no Telegram. Para ver as mídias, <a href="https://t.me/+8vfk3Yem0X05YWNh" target="_blank" rel="noopener noreferrer">entre no grupo</a> e use a mesma conta no app.</p>
     <p id="msg" aria-live="polite">O download começa em instantes.</p>
     <div class="dl-actions">
       <a class="btn btn-primary" id="link" href="https://github.com/Nobrinho/ntv2/releases/latest/download/ntv.apk">Toque aqui para baixar</a>
-      <a class="btn btn-ghost" href="../instalar/">Ver como instalar</a>
+      <a class="btn btn-ghost" href="../instalar/index.html">Ver como instalar</a>
     </div>
   </div>
 </main>
@@ -53,15 +55,15 @@
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand">
-        <a class="brand" href="../"><img src="../logo.png" alt="NBR Play" width="32" height="32" decoding="async">NBR Play</a>
+        <a class="brand" href="../index.html"><img src="../assets/brand.png" alt="" width="32" height="32" decoding="async">NBR Play</a>
         <p>Cliente de mídia para TV, Fire TV, projetor e celular Android. Não hospeda nem distribui conteúdo.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
           <span class="label">Páginas</span>
-          <a href="../">Privacidade</a>
-          <a href="../instalar/">Instalar o app</a>
-          <a href="./">Baixar APK</a>
+          <a href="../index.html#privacidade">Privacidade</a>
+          <a href="../instalar/index.html">Instalar o app</a>
+          <a href="index.html">Baixar APK</a>
         </div>
         <div class="footer-col">
           <span class="label">Contato &amp; LGPD</span>
@@ -72,7 +74,7 @@
     </div>
     <div class="footer-bottom">
       <span>NBR Play · Android 6.0 ou mais novo</span>
-      <a class="footer-pill" href="../instalar/">Downloader: <code>5801714</code></a>
+      <a class="footer-pill" href="../instalar/index.html">Downloader: <code>5801714</code></a>
     </div>
   </div>
 </footer>
@@ -80,7 +82,7 @@
 <script>
   // O update.json (o mesmo que o app usa para se atualizar) diz qual é o APK da versão atual.
   // Endereço absoluto: o manifesto só é publicado em /ntv2/ (este site também é servido por outro repo).
-  fetch('/ntv2/update.json', { cache: 'no-store' })
+  fetch('https://nobrinho.github.io/ntv2/update.json', { cache: 'no-store' })
     .then(function (r) { return r.json(); })
     .then(function (u) {
       document.getElementById('link').href = u.downloadUrl;

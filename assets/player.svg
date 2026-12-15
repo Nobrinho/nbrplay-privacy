@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#193592"/><stop offset=".33" stop-color="#8860cf"/><stop offset=".58" stop-color="#ff9085"/><stop offset=".72" stop-color="#ffca91"/><stop offset="1" stop-color="#392273"/>
+  </linearGradient>
+  <linearGradient id="fade" x2="0" y2="1"><stop stop-opacity="0"/><stop offset="1" stop-color="#050a20"/></linearGradient>
+  <path id="pine" d="M0 0l-6 18 3-1-7 15 5-2-9 19h28L5 30l5 2-7-15 3 1z"/>
+  <g id="forest" fill="#101337"><use href="#pine"/><use href="#pine" x="13" y="12"/><use href="#pine" x="28" y="-10"/><use href="#pine" x="43" y="5"/><use href="#pine" x="57" y="-4"/></g>
+  <g id="scene">
+   <path fill="url(#sky)" d="M0 0h480v270H0z"/>
+   <circle cx="310" cy="124" r="43" fill="#ffdfac"/>
+   <path fill="#ffd5bf" opacity=".5" d="M104 90l157-5-38 5zm175 19 118-5-30 5zM70 58l88-4-20 4z"/>
+   <path fill="#a45294" d="M0 142l108-28 67 19 43-15 61 30 38-10 16 2 56-26 91 5v96H0z"/>
+   <path fill="#603781" d="M0 81l35 24 16-4 72 37 33-5 110 42 52-21 18 3 55-29 17 2 72-55v130H0z"/>
+   <path fill="#322565" d="M0 126l50 19 55 10 47 24 80 12h71l73-31 30-2 74-37v149H0z"/>
+   <path fill="#ff99aa" d="M144 191h190l-85 9 110 15-195 17 119-17-88-16 43-4z"/>
+   <path fill="#101337" d="M0 160l200 62 96 9 184-58v97H0z"/>
+   <use href="#forest" x="0" y="131"/><use href="#forest" x="60" y="156"/><use href="#forest" x="119" y="175"/><use href="#forest" x="365" y="162"/><use href="#forest" x="425" y="139"/>
+   <path fill="url(#fade)" d="M0 170h480v100H0z"/>
+  </g>
+  <g id="play"><circle r="27" fill="#131630" fill-opacity=".38" stroke="#fff" stroke-opacity=".7"/><path fill="white" d="M-7-12 13 0-7 12z"/></g>
+  <clipPath id="mobile"><rect x="426" y="127" width="110" height="216" rx="14"/></clipPath>
+ </defs>
+ <path stroke="#626981" stroke-width="7" d="M87 277l-32 33m356-33 33 33"/>
+ <rect x="8" y="6" width="496" height="288" rx="12" stroke="#636b83" stroke-width="2" fill="#050710"/>
+ <use href="#scene" x="16" y="14"/><use href="#play" x="256" y="149"/>
+ <path stroke="#ffffff66" stroke-width="4" d="M39 258h420"/><path stroke="#63dbff" stroke-width="4" d="M39 258h142"/><circle cx="181" cy="258" r="5" fill="#63dbff"/>
+ <rect x="420" y="121" width="122" height="228" rx="20" stroke="#8790a6" stroke-width="2" fill="#060810"/>
+ <g clip-path="url(#mobile)"><use href="#scene" transform="translate(234 127) scale(.8)"/><use href="#play" transform="translate(481 235) scale(.6)"/></g>
+ <path stroke="white" stroke-width="3" stroke-linecap="round" d="M462 336h38"/><circle cx="481" cy="135" r="4" fill="#070919"/>
+</svg>

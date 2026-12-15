@@ -85,6 +85,7 @@
   fetch('https://nobrinho.github.io/ntv2/update.json', { cache: 'no-store' })
     .then(function (r) { return r.json(); })
     .then(function (u) {
+      if (!u.downloadUrl) return; // manifesto sem link: mantém o link fixo
       document.getElementById('link').href = u.downloadUrl;
       document.getElementById('msg').textContent =
         'Versão ' + u.versionName + ' · ' + (u.sizeBytes / 1048576).toFixed(0) + ' MB';

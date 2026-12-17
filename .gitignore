@@ -1,2 +1,5 @@
 exemplos/
 exemplos-v2/
+
+# Cópia local do NBR Studio (só para a prévia); o índice vive no bucket privado do backend.
+docs/index.json
